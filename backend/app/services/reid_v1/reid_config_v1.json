@@ -1,0 +1,18 @@
+{
+    "version": "1.0",
+    "species": "elephant",
+    "weights": {
+        "appearance": 0.55,
+        "color": 0.2,
+        "shape": 0.15,
+        "landmarks": 0.1
+    },
+    "thresholds": {
+        "match_candidate": 0.8,
+        "review_required": 0.65,
+        "minimum_margin": 0.03,
+        "minimum_features": 3
+    },
+    "automatic_identity_assignment": false,
+    "production_calibrated": false
+}

@@ -1,0 +1,62 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Persistent application data - keep locally, deploy separately
+backend/data/
+backend/uploads/
+backend/processed/
+backend/processed_videos/
+processed_videos/
+
+# Datasets and diagnostic artifacts
+backend/datasets/
+backend/diagnostics/
+backend/test_images/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives and temporary files
+*.tmp
+*.temp
+
+# Generated diagnostic image
+video_contact_sheet.jpg
+
+# Development backups - not required for deployment
+backend/backup_*/
+backend/nightfield_patch/
+**/*.backup*
+**/*.bak
+**/*_backup.py
+backend/nightfield_video_source.zip

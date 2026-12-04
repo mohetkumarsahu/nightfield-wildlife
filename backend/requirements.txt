@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+numpy
+pillow
+opencv-python
+
+torch
+torchvision
+
+deep-sort-realtime
+SQLAlchemy>=2.0.0
+pydantic
+ultralytics
